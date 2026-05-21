@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>博通石材（高端定制品牌）</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:
+  "PingFang SC",
+  "Microsoft YaHei",
+  sans-serif;
+
+  background:
+  linear-gradient(
+  135deg,
+  #050505,
+  #111111,
+  #1a140f,
+  #0b0b0b,
+  #25180d,
+  #101010
+  );
+
+  background-size:400% 400%;
+
+  animation:bgFlow 18s ease infinite;
+
+  color:white;
+
+  overflow-x:hidden;
+
+}
+
+/* ===== 动态黑金背景 ===== */
+
+@keyframes bgFlow{
+
+  0%{
+    background-position:0% 50%;
+  }
+
+  50%{
+    background-position:100% 50%;
+  }
+
+  100%{
+    background-position:0% 50%;
+  }
+
+}
+
+/* ===== 金色氛围 ===== */
+
+.gold-light{
+
+  position:fixed;
+
+  width:1000px;
+  height:1000px;
+
+  background:
+  radial-gradient(
+  circle,
+  rgba(212,175,55,0.12),
+  transparent 70%
+  );
+
+  top:-300px;
+  right:-200px;
+
+  z-index:-1;
+
+  filter:blur(50px);
+
+  animation:goldMove1 12s ease-in-out infinite;
+
+}
+
+.gold-light2{
+
+  position:fixed;
+
+  width:700px;
+  height:700px;
+
+  background:
+  radial-gradient(
+  circle,
+  rgba(255,215,120,0.08),
+  transparent 70%
+  );
+
+  bottom:-200px;
+  left:-200px;
+
+  z-index:-1;
+
+  filter:blur(60px);
+
+  animation:goldMove2 14s ease-in-out infinite;
+
+}
+
+@keyframes goldMove1{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(60px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+@keyframes goldMove2{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-50px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+img{
+  width:100%;
+  display:block;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+/* ===== NAV ===== */
+
+header{
+
+  position:fixed;
+  top:0;
+  left:0;
+
+  width:100%;
+
+  padding:28px 70px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  z-index:999;
+
+  background:
+  rgba(0,0,0,0.18);
+
+  backdrop-filter:blur(18px);
+
+  border-bottom:
+  1px solid rgba(255,255,255,0.05);
+
+}
+
+.logo{
+
+  font-size:28px;
+  letter-spacing:10px;
+  font-weight:300;
+
+}
+
+nav{
+
+  display:flex;
+  gap:40px;
+
+}
+
+nav a{
+
+  font-size:13px;
+  letter-spacing:3px;
+
+  opacity:0.72;
+
+  transition:0.4s;
+
+  position:relative;
+
+}
+
+nav a::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:0;
+  bottom:-8px;
+
+  width:0%;
+  height:1px;
+
+  background:white;
+
+  transition:0.4s;
+
+}
+
+nav a:hover{
+
+  opacity:1;
+
+}
+
+nav a:hover::after{
+
+  width:100%;
+
+}
+
+/* ===== HERO ===== */
+
+.hero{
+
+  position:relative;
+
+  height:100vh;
+
+  overflow:hidden;
+
+}
+
+.hero img{
+
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+
+  filter:brightness(0.62);
+
+  animation:heroZoom 8s ease forwards;
+
+}
+
+@keyframes heroZoom{
+
+  from{
+    transform:scale(1.12);
+  }
+
+  to{
+    transform:scale(1);
+  }
+
+}
+
+/* ===== 光影 ===== */
+
+.hero-light{
+
+  position:absolute;
+  inset:0;
+
+  background:
+  linear-gradient(
+  115deg,
+  transparent 20%,
+  rgba(255,255,255,0.02) 35%,
+  rgba(255,255,255,0.15) 45%,
+  rgba(255,255,255,0.02) 55%,
+  transparent 70%
+  );
+
+  mix-blend-mode:screen;
+
+  animation:lightMove 10s linear infinite;
+
+}
+
+@keyframes lightMove{
+
+  from{
+    transform:translateX(-40%);
+  }
+
+  to{
+    transform:translateX(40%);
+  }
+
+}
+
+/* ===== HERO CONTENT ===== */
+
+.hero-content{
+
+  position:absolute;
+
+  left:80px;
+  top:50%;
+
+  transform:translateY(-50%);
+
+  z-index:10;
+
+  max-width:760px;
+
+}
+
+.hero-sub{
+
+  font-size:14px;
+  letter-spacing:6px;
+
+  color:#d4af37;
+
+  margin-bottom:24px;
+
+  opacity:0;
+
+  animation:fadeUp 1s ease forwards;
+
+}
+
+.hero-title{
+
+  font-size:100px;
+  line-height:0.95;
+
+  font-weight:200;
+
+  margin-bottom:30px;
+
+  opacity:0;
+
+  animation:
+  fadeUp 1.5s ease forwards;
+
+  animation-delay:0.2s;
+
+}
+
+.hero-desc{
+
+  max-width:560px;
+
+  line-height:2;
+
+  color:
+  rgba(255,255,255,0.72);
+
+  margin-bottom:50px;
+
+  opacity:0;
+
+  animation:
+  fadeUp 2s ease forwards;
+
+  animation-delay:0.5s;
+
+}
+
+@keyframes fadeUp{
+
+  from{
+
+    opacity:0;
+    transform:translateY(40px);
+
+  }
+
+  to{
+
+    opacity:1;
+    transform:translateY(0);
+
+  }
+
+}
+
+.btn{
+
+  display:inline-flex;
+
+  align-items:center;
+  justify-content:center;
+
+  padding:18px 42px;
+
+  border:
+  1px solid rgba(255,255,255,0.2);
+
+  font-size:13px;
+  letter-spacing:4px;
+
+  overflow:hidden;
+
+  position:relative;
+
+  transition:0.5s;
+
+  opacity:0;
+
+  animation:
+  fadeUp 2.2s ease forwards;
+
+  animation-delay:0.8s;
+
+}
+
+.btn::before{
+
+  content:"";
+
+  position:absolute;
+
+  width:100%;
+  height:100%;
+
+  background:white;
+
+  left:-100%;
+  top:0;
+
+  transition:0.5s;
+
+  z-index:-1;
+
+}
+
+.btn:hover{
+
+  color:black;
+
+}
+
+.btn:hover::before{
+
+  left:0;
+
+}
+
+/* ===== SECTION ===== */
+
+section{
+
+  padding:140px 80px;
+
+}
+
+.section-sub{
+
+  color:#d4af37;
+
+  letter-spacing:5px;
+
+  margin-bottom:18px;
+
+  font-size:13px;
+
+}
+
+.section-title{
+
+  font-size:72px;
+  font-weight:200;
+
+  line-height:1.1;
+
+  margin-bottom:28px;
+
+}
+
+.section-desc{
+
+  max-width:700px;
+
+  line-height:2;
+
+  color:
+  rgba(255,255,255,0.65);
+
+  margin-bottom:80px;
+
+}
+
+/* ===== PRODUCTS ===== */
+
+.products{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(3,1fr);
+
+  gap:28px;
+
+}
+
+.card{
+
+  position:relative;
+
+  overflow:hidden;
+
+  border-radius:10px;
+
+  background:
+  rgba(255,255,255,0.03);
+
+  backdrop-filter:blur(10px);
+
+  border:
+  1px solid rgba(255,255,255,0.05);
+
+  transition:0.6s;
+
+  cursor:pointer;
+
+}
+
+.card:hover{
+
+  transform:translateY(-12px);
+
+  box-shadow:
+  0 30px 60px rgba(0,0,0,0.35);
+
+}
+
+.card img{
+
+  height:650px;
+
+  object-fit:cover;
+
+  transition:1s;
+
+}
+
+.card:hover img{
+
+  transform:scale(1.06);
+
+}
+
+.card-info{
+
+  padding:30px;
+
+}
+
+.card-info h3{
+
+  font-size:32px;
+  font-weight:200;
+
+  margin-bottom:10px;
+
+}
+
+.card-info p{
+
+  font-size:13px;
+
+  letter-spacing:3px;
+
+  opacity:0.65;
+
+}
+
+/* ===== SHOWCASE ===== */
+
+.showcase{
+
+  position:relative;
+
+  height:95vh;
+
+  overflow:hidden;
+
+}
+
+.showcase img{
+
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+
+  filter:brightness(0.58);
+
+}
+
+.showcase-content{
+
+  position:absolute;
+  inset:0;
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+  justify-content:center;
+
+  text-align:center;
+
+}
+
+.showcase-content h2{
+
+  font-size:92px;
+  font-weight:200;
+
+  margin-bottom:24px;
+
+}
+
+.showcase-content p{
+
+  max-width:720px;
+
+  line-height:2;
+
+  color:
+  rgba(255,255,255,0.78);
+
+}
+
+/* ===== BRAND ===== */
+
+.brand{
+
+  display:grid;
+
+  grid-template-columns:
+  1fr 1fr;
+
+  gap:70px;
+
+  align-items:center;
+
+}
+
+.brand img{
+
+  height:850px;
+
+  object-fit:cover;
+
+  border-radius:12px;
+
+}
+
+.brand-content h2{
+
+  font-size:76px;
+  font-weight:200;
+
+  margin-bottom:30px;
+
+}
+
+.brand-content p{
+
+  line-height:2;
+
+  color:
+  rgba(255,255,255,0.68);
+
+  margin-bottom:40px;
+
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+
+  padding:70px 80px;
+
+  display:flex;
+  justify-content:space-between;
+
+  border-top:
+  1px solid rgba(255,255,255,0.06);
+
+  color:
+  rgba(255,255,255,0.5);
+
+  font-size:14px;
+
+}
+
+/* ===== 滚动动画 ===== */
+
+.reveal{
+
+  opacity:0;
+
+  transform:translateY(80px);
+
+  transition:
+  opacity 1.2s ease,
+  transform 1.2s ease;
+
+}
+
+.reveal.active{
+
+  opacity:1;
+  transform:translateY(0);
+
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:1000px){
+
+  header{
+
+    padding:24px;
+
+  }
+
+  nav{
+
+    display:none;
+
+  }
+
+  .hero-content{
+
+    left:24px;
+    right:24px;
+
+  }
+
+  .hero-title{
+
+    font-size:58px;
+
+  }
+
+  section{
+
+    padding:100px 24px;
+
+  }
+
+  .section-title{
+
+    font-size:46px;
+
+  }
+
+  .products{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .card img{
+
+    height:500px;
+
+  }
+
+  .showcase-content h2{
+
+    font-size:52px;
+
+  }
+
+  .brand{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .brand img{
+
+    height:500px;
+
+  }
+
+  footer{
+
+    flex-direction:column;
+
+    gap:12px;
+
+    padding:40px 24px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- 黑金光影 -->
+
+<div class="gold-light"></div>
+<div class="gold-light2"></div>
+
+<!-- NAV -->
+
+<header>
+
+<div class="logo">
+博通石材（高端定制品牌）
+</div>
+
+<nav>
+
+<a href=" ">首页</a >
+<a href="#">产品中心</a >
+<a href="#">空间案例</a >
+<a href="#">品牌介绍</a >
+<a href="#">联系我们</a >
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<!-- 首页主图 -->
+
+
+<div class="hero-light"></div>
+
+<div class="hero-content">
+
+<div class="hero-sub">
+NATURAL STONE · SPACE ART
+</div>
+
+<h1 class="hero-title">
+奢石空间<br>
+艺术美学
+</h1>
+
+<p class="hero-desc">
+
+通过天然奢石、建筑空间与现代光影融合，
+呈现真正具有高级感的商业空间艺术。
+
+</p >
+
+<a href="#" class="btn">
+查看产品
+</a >
+
+</div>
+
+</section>
+
+<!-- PRODUCT -->
+
+<section class="reveal">
+
+<div class="section-sub">
+FEATURED COLLECTION
+</div>
+
+<h2 class="section-title">
+天然纹理<br>
+高级表达
+</h2>
+
+<p class="section-desc">
+
+每一块天然石材，
+都拥有不可复制的自然纹理与空间气质，
+构建真正高级的现代建筑氛围。
+
+</p >
+
+<div class="products">
+
+<div class="card">
+
+<img src="1.jpg" alt="">>
+
+<div class="card-info">
+
+<h3>Bianco Luxe</h3>
+<p>LUXURY MARBLE</p >
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="3.jpg" alt="">
+
+<div class="card-info">
+
+<h3>Royal Beige</h3>
+<p>NATURAL STONE</p >
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="4.jpg" alt="">
+
+<div class="card-info">
+
+<h3>Imperial Grey</h3>
+<p>QUARTZITE</p >
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SHOWCASE -->
+
+<section class="showcase reveal">
+
+
+
+<div class="showcase-content">
+
+<h2>
+空间与光影
+</h2>
+
+<p>
+
+让天然石材与建筑空间融合，
+通过尺度、纹理与灯光，
+塑造真正具有高级感的现代奢石空间。
+
+</p >
+
+</div>
+
+</section>
+
+<!-- BRAND -->
+
+<section class="brand reveal">
+
+<img src="5.jpg" alt="">
+
+<div class="brand-content">
+
+<div class="section-sub">
+BRAND STORY
+</div>
+
+<h2>
+自然造物<br>
+建筑艺术
+</h2>
+
+<p>
+
+从全球精选矿源，
+到现代化精工加工，
+我们专注于高端天然石材的艺术表达，
+让每一块石材成为空间中的视觉核心。
+
+</p >
+
+<a href="#" class="btn">
+了解品牌
+</a >
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div>
+© 联系我们 18727772888
+</div>
+
+<div>
+微信 · WXB27772888
+</div>
+
+</footer>
+
+<!-- 滚动动画 -->
+
+<script>
+
+const reveals =
+document.querySelectorAll('.reveal');
+
+window.addEventListener('scroll',()=>{
+
+  reveals.forEach(reveal=>{
+
+    const windowHeight =
+    window.innerHeight;
+
+    const revealTop =
+    reveal.getBoundingClientRect().top;
+
+    if(revealTop < windowHeight - 100){
+
+      reveal.classList.add('active');
+
+    }
+
+  });
+
+});
+
+</script>
+
+</body>
+
+</html>
